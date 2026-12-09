@@ -1,0 +1,31 @@
+name: Mawaqiti
+options:
+  bundleIdPrefix: com.yourname
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  Mawaqiti:
+    type: application
+    platform: iOS
+    sources: [Mawaqiti]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.yourname.mawaqiti
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.0"
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ""
+    info:
+      path: Mawaqiti/Info.plist
+      properties:
+        CFBundleDisplayName: مواقيتي
+        UILaunchScreen: {}
+        NSLocationWhenInUseUsageDescription: نحتاج موقعك لحساب مواقيت الصلاة واتجاه القبلة.
+        CFBundleDevelopmentRegion: ar
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
